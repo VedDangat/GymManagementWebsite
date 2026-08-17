@@ -1,0 +1,6 @@
+{
+  "name": "FitForge - Gym Management & Intelligence Platform",
+  "description": "Comprehensive gym management platform with AI insights, member portal, trainers directory, pricing tiers, and real-time admin analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
